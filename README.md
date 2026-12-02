@@ -1,6 +1,6 @@
 # Dominica: case law in git
 
-Judgments of the Eastern Caribbean Supreme Court in and for the Commonwealth of Dominica (the High Court of Justice and the Eastern Caribbean Court of Appeal) and of the Caribbean Court of Justice on appeal from Dominica, as the Eastern Caribbean Supreme Court publishes them on [judgments.eccourts.org](https://judgments.eccourts.org/category/commonwealth-of-dominica/): one file and one commit per decision, dated noon America/Dominica on the day of judgment the court records. Private.
+Judgments of the Eastern Caribbean Supreme Court in and for the Commonwealth of Dominica (the High Court of Justice and the Eastern Caribbean Court of Appeal) and of the Caribbean Court of Justice on appeal from Dominica, as the Eastern Caribbean Supreme Court publishes them on [judgments.eccourts.org](https://judgments.eccourts.org/category/commonwealth-of-dominica/): one file and one commit per decision, dated noon America/Dominica on the day of judgment the court records.
 
 **What is in it now:** 449 decisions (361 High Court, 86 Court of Appeal, 2 Caribbean Court of Justice), 1992 to 2026, under `high-court/`, `court-of-appeal/` and `caribbean-court-of-justice/`, by year. The site lists 582 Dominica entries; the rest are listed below.
 
