@@ -2,9 +2,9 @@
 
 Judgments of the Eastern Caribbean Supreme Court in and for the Commonwealth of Dominica (the High Court of Justice and the Eastern Caribbean Court of Appeal) and of the Caribbean Court of Justice on appeal from Dominica, as the Eastern Caribbean Supreme Court publishes them on [judgments.eccourts.org](https://judgments.eccourts.org/category/commonwealth-of-dominica/): one file and one commit per decision, dated noon America/Dominica on the day of judgment the court records.
 
-**What is in it now:** 469 decisions (371 High Court, 96 Court of Appeal, 2 Caribbean Court of Justice), 1992 to 2026, under `high-court/`, `court-of-appeal/` and `caribbean-court-of-justice/`, by year. The site lists 582 Dominica entries; the rest are listed below.
+**What is in it now:** 471 decisions (372 High Court, 97 Court of Appeal, 2 Caribbean Court of Justice), 1992 to 2026, under `high-court/`, `court-of-appeal/` and `caribbean-court-of-justice/`, by year. The site lists 582 Dominica entries; the rest are listed below.
 
-The text is the court site's own text of each judgment, as its WordPress API serves it (three come from the text layer of the linked PDF); 20 judgments whose PDF is page scans with no text layer are read by OCR (Tesseract, locally) and say so in their header and commit (`Text-source: text by OCR ...`); their text is checked against the vocabulary of the court's typed judgments and the year of judgment, and goes through the same protection, but is not proof-read; otherwise nothing is checked against the PDF. Each commit carries `Court:`, `Decided:`, `In-force:`, `Text-source:`, `Source:` and `Source-pdf:` trailers, and `Case-number:` where the site records one.
+The text is the court site's own text of each judgment, as its WordPress API serves it (three come from the text layer of the linked PDF); 22 judgments whose PDF is page scans with no text layer are read by OCR (Tesseract, locally) and say so in their header and commit (`Text-source: text by OCR ...`); their text is checked against the vocabulary of the court's typed judgments and the year of judgment, and goes through the same protection, but is not proof-read; otherwise nothing is checked against the PDF. Each commit carries `Court:`, `Decided:`, `In-force:`, `Text-source:`, `Source:` and `Source-pdf:` trailers, and `Case-number:` where the site records one.
 
 ## Left out
 
@@ -12,11 +12,9 @@ The text is the court site's own text of each judgment, as its WordPress API ser
 
 - Pericson Isidore v Marpin 2k4 Ltd (https://judgments.eccourts.org/pericson-isidore-v-marpin-2k4-ltd/): no day of judgment recorded
 - Mona Johnson v Michael Simpson Roberts (https://judgments.eccourts.org/mona-johnson-v-michael-simpson-roberts/): no day of judgment recorded
-- Verdun David v Elwin Bedneau (https://judgments.eccourts.org/verdun-david-v-elwin-bedneau/): the PDF is page scans with no text layer (not OCRed)
 - Lucretia Gabriel v Joseph LeBlanc (https://judgments.eccourts.org/lucretia-gabriel-v-joseph-leblanc/): the site serves no text and its PDF link does not resolve
 - Edison Lewis v Davina Dangleben et al (https://judgments.eccourts.org/edison-lewis-v-davina-dangleben-et-al/): the site serves no text and its PDF link does not resolve
 - Josephine Grayson v Joycelyn Seaman (https://judgments.eccourts.org/josephine-grayson-v-joycelyn-seaman/): the site serves no text and its PDF link does not resolve
-- Telford Shillingford v Police (https://judgments.eccourts.org/telford-shillingford-v-police/): the PDF is page scans with no text layer (not OCRed)
 
 ## Sources
 
